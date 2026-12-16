@@ -12,10 +12,10 @@ print(phrase.isupper());
 print(phrase.lower().islower());
 print(phrase.upper().isupper());
 
-print(len(phrase));
+print(len(phrase)); # 15
 
-print(phrase[0]);
+print(phrase[0]); # G
 
-print(phrase.index("ira"));
+print(phrase.index("ira")); # 1
 
-print(phrase.replace("Giraffe", "Wolf"));
+print(phrase.replace("Giraffe", "Wolf")); # Wolf Academy
